@@ -1,0 +1,6 @@
+{
+  "name": "Unified Accessibility Platform",
+  "description": "A modular, WCAG 2.2 AA accessibility ecosystem uniting RouteCue transit guidance, AI-ready content conversion, institutional Quick Connect, and sensory-adaptive modes.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
